@@ -1,0 +1,35 @@
+h3{
+    display: inline-block;
+}
+ol{
+display: none;
+}
+.overflow{
+    border: solid red 5px;
+    width: 350px;
+    height: 100px;
+    overflow: auto;
+}
+
+.container{
+    display: flex;
+    background: pink;
+    height: 350px;
+    /* flex-direction: row;
+    flex-wrap: wrap-reverse;  */
+    flex-flow: column wrap;
+    justify-content:space-evenly;
+    align-items: centerd;
+    
+
+}
+.child1{
+    background: gray;
+}
+
+.child2{
+    background: yellowgreen;
+}
+.child3{
+    background-color: aqua;
+}
